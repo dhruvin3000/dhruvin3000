@@ -3,7 +3,7 @@
 ## 🎓 About Me
 - 🎓 Student at **School of Computer Science and Engineering (SOCSE)**
 - 💻 Full-Stack Developer | Embedded Systems Engineer | Unity Developer
-- 📧 Reach me: **23bt04026@socse.edu**
+- 📧 Reach me: **dhruvinjayswal@gmail.com**
 - 🌱 Currently learning: Advanced IoT, Modern Web Development, System Design
 - 🚀 Passionate about building tools that solve real-world problems
 - 🔧 Love working on embedded systems, web apps, and automation
